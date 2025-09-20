@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VerdiX Academy — Domine Finanças & Investimentos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#050505;
+      --card:#0b0b0b;
+      --green-deep:#00b26a; /* neon green */
+      --green-dark:#00794f;
+      --green-light:#8ef7c7;
+      --glass: rgba(255,255,255,0.03);
+      --accent: linear-gradient(90deg,var(--green-deep),#00e682);
+      --max-width:1200px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; background:radial-gradient(1200px 600px at 10% 10%, rgba(0,178,106,0.06), transparent), radial-gradient(900px 400px at 90% 90%, rgba(0,150,96,0.04), transparent), var(--bg); color:#e6fff6}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--max-width);margin:0 auto;padding:40px 20px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:56px;height:56px;border-radius:12px;background:var(--accent);box-shadow:0 8px 30px rgba(0,178,106,0.18);display:flex;align-items:center;justify-content:center;font-weight:800;color:#021;letter-spacing:0.5px}
+    .brand h1{margin:0;font-size:20px}
+    nav{display:flex;gap:18px;align-items:center}
+    .btn-ghost{padding:10px 14px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.06)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 460px;gap:40px;align-items:center;padding:48px 0}
+    .hero-left h2{font-size:42px;line-height:1.02;margin:0 0 18px}
+    .hero-left p{color:rgba(230,255,246,0.85);margin:0 0 24px;font-size:16px}
+    .cta-row{display:flex;gap:14px;align-items:center}
+
+    /* Animated primary button */
+    .btn-primary{background:var(--accent);border:none;padding:14px 20px;border-radius:12px;color:#021;font-weight:700;cursor:pointer;box-shadow:0 8px 30px rgba(0,230,130,0.12);transform:translateZ(0);transition:transform .22s ease,box-shadow .22s ease}
+    .btn-primary:hover{transform:translateY(-4px);box-shadow:0 18px 50px rgba(0,230,130,0.16)}
+    .btn-outline{padding:12px 16px;border-radius:12px;border:1px solid rgba(255,255,255,0.08);background:transparent}
+
+    /* Pricing cards */
+    .cards{display:flex;gap:18px;flex-wrap:wrap}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:16px;padding:20px;width:320px;box-shadow:0 6px 20px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.03)}
+    .badge{display:inline-block;padding:8px 10px;border-radius:10px;background:rgba(0,0,0,0.35);font-weight:600;margin-bottom:12px}
+    .price{font-size:28px;font-weight:800;margin:8px 0}
+    .features{opacity:0.92;margin:12px 0 18px}
+
+    /* Animated buy button inside card */
+    .buy{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;background:linear-gradient(90deg,var(--green-deep),#00e682);color:#021;font-weight:700;border:none;cursor:pointer;box-shadow:0 8px 30px rgba(0,230,130,0.12);transition:transform .18s ease}
+    .buy:active{transform:translateY(2px)}
+
+    /* Testimonials */
+    .testimonials{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .testimonial{background:var(--glass);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+    .stars{color:var(--green-light);font-weight:700}
+
+    /* Support form */
+    .support{margin-top:40px;background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.2));padding:20px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
+    .form-row{display:flex;gap:12px}
+    input,textarea,select{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit}
+    label{font-size:13px;color:rgba(230,255,246,0.9);display:block;margin-bottom:6px}
+    .muted{color:rgba(230,255,246,0.62);font-size:13px}
+
+    footer{margin-top:48px;padding:24px 0;color:rgba(230,255,246,0.6);display:flex;justify-content:space-between;align-items:center}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .testimonials{grid-template-columns:1fr}
+      .cards{justify-content:center}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">V</div>
+        <div>
+          <h1>VerdiX Academy</h1>
+          <div class="muted">Domine Finanças & Investimentos</div>
+        </div>
+      </div>
+      <nav>
+        <a class="btn-ghost" href="#planos">Planos</a>
+        <a class="btn-ghost" href="#depoimentos">Depoimentos</a>
+        <a class="btn-ghost" href="#suporte">Suporte</a>
+        <a class="btn-primary" href="#planos">Garantir Agora</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-left">
+          <h2>Transforme seu conhecimento financeiro — de zero a investidor confiante.</h2>
+          <p>Curso completo com estratégias práticas de gestão, investimentos, análise e mentoria dedicada. Conteúdo direto ao ponto, aplicável no dia a dia para gerar resultados reais.</p>
+          <div class="cta-row">
+            <a class="btn-primary" href="#planos">Quero Garantir Agora</a>
+            <a class="btn-outline" href="#depoimentos">Veja Depoimentos</a>
+          </div>
+          <div style="margin-top:18px" class="muted">Acesso imediato — Conteúdo 100% online — Suporte dedicado</div>
+        </div>
+
+        <aside aria-hidden="true">
+          <div style="background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.16));padding:20px;border-radius:14px;"> 
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px">
+              <div style="width:64px;height:64px;border-radius:12px;background:rgba(255,255,255,0.02);display:flex;align-items:center;justify-content:center;font-weight:700">IMG</div>
+              <div>
+                <div class="badge">Oferta de Lançamento</div>
+                <div class="price">A partir de R$ 97,00</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <div style="flex:1;min-width:120px">
+                <div class="muted">Bônus:</div>
+                <div style="font-weight:700">Checklist de investimentos</div>
+              </div>
+              <div style="flex:1;min-width:120px">
+                <div class="muted">Mentoria:</div>
+                <div style="font-weight:700">Aulas ao vivo semanais</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="planos">
+        <h3 style="margin-top:6px">Planos</h3>
+        <p class="muted">Escolha o plano que mais combina com seu objetivo. Todos com garantia de satisfação.</p>
+        <div class="cards" style="margin-top:16px">
+
+          <!-- BASIC -->
+          <article class="card">
+            <div class="badge">BASIC</div>
+            <h4>Plano Básico</h4>
+            <div class="price">R$ 97,00</div>
+            <p class="features">Acesso ao curso completo, materiais em PDF, comunidade fechada.</p>
+            <a href="https://pay.kiwify.com.br/pn7HC8v" class="buy">Garantir Agora →</a>
+          </article>
+
+          <!-- PRO+MENTORIA -->
+          <article class="card" style="border:2px solid rgba(0,178,106,0.12);box-shadow:0 12px 40px rgba(0,178,106,0.08)">
+            <div class="badge">PRO + MENTORIA</div>
+            <h4>Pro + Mentoria</h4>
+            <div class="price">R$ 197,00</div>
+            <p class="features">Tudo do Básico + sessões de mentoria em grupo e conteúdos avançados.</p>
+            <a href="https://pay.kiwify.com.br/349EAsb" class="buy">Garantir Agora →</a>
+          </article>
+
+          <!-- MASTER -->
+          <article class="card">
+            <div class="badge">MASTER</div>
+            <h4>Master</h4>
+            <div class="price">R$ 297,00</div>
+            <p class="features">Mentoria individual, análises personalizadas e certificados exclusivos.</p>
+            <a href="https://pay.kiwify.com.br/nOhOmJz" class="buy">Garantir Agora →</a>
+          </article>
+
+        </div>
+
+        <!-- Testemunhos -->
+        <div id="depoimentos" style="margin-top:28px">
+          <h3>Depoimentos</h3>
+          <div class="testimonials">
+            <div class="testimonial">
+              <div class="stars">★★★★★</div>
+              <p style="margin:8px 0">"O curso mudou totalmente minha forma de investir. Conteúdo direto e aplicável."</p>
+              <div class="muted">— Ana P., aluna</div>
+            </div>
+            <div class="testimonial">
+              <div class="stars">★★★★★</div>
+              <p style="margin:8px 0">"A mentoria fez diferença. Suporte excelente e professores presentes."</p>
+              <div class="muted">— João M., aluno</div>
+            </div>
+            <div class="testimonial">
+              <div class="stars">★★★★★</div>
+              <p style="margin:8px 0">"Conteúdo premium com linguagem que qualquer um entende."</p>
+              <div class="muted">— Carla R., aluna</div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Support -->
+      <section id="suporte" class="support">
+        <h3>Suporte & Contato</h3>
+        <p class="muted">Preencha seus dados e nossa equipe retornará em até 24 horas.</p>
+        <form style="margin-top:12px" onsubmit="event.preventDefault();alert('Formulário enviado — integração de backend não configurada.');">
+          <div class="form-row">
+            <div style="flex:1">
+              <label>Nome completo</label>
+              <input required type="text" placeholder="Seu nome" />
+            </div>
+            <div style="flex:1">
+              <label>E‑mail</label>
+              <input required type="email" placeholder="seu@exemplo.com" />
+            </div>
+          </div>
+          <div style="margin-top:12px">
+            <label>WhatsApp</label>
+            <input type="tel" placeholder="(99) 9 9999-9999" />
+          </div>
+          <div style="margin-top:12px">
+            <label>Assunto</label>
+            <select>
+              <option>Suporte técnico</option>
+              <option>Dúvida sobre conteúdo</option>
+              <option>Problema no pagamento</option>
+              <option>Outros</option>
+            </select>
+          </div>
+          <div style="margin-top:12px">
+            <label>Mensagem</label>
+            <textarea rows="4" placeholder="Conte-nos como podemos ajudar..."></textarea>
+          </div>
+          <div style="margin-top:14px;display:flex;gap:12px;align-items:center">
+            <button type="submit" class="btn-primary">Enviar</button>
+            <div class="muted">Ou envie para: contato@verdixacademy.com.br</div>
+          </div>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© VerdiX Academy — Todos os direitos reservados</div>
+      <div class="muted">Política de privacidade • Termos</div>
+    </footer>
+  </div>
+
+</body>
+</html>
